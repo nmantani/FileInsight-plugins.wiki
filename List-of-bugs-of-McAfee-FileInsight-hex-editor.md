@@ -9,7 +9,7 @@ getDocument() should return all content of a file, but it returns truncated data
 ### "}" (0x7d) and "~" (0x7e) are not displayed in hex view
 In text view, they are displayed correctly.
 
-### Windows of showSimpleDialog() Python API is not modal
+### Window of showSimpleDialog() Python API is not modal
 If you click FileInsight main window during a window of showSimpleDialog() is shown, the window of showSimpleDialog() will go behind the main window and no further operation will be possible because the main window is freezed. So I created a replacement of showSimpleDialog() with Tkinter for my plugins.
 
 ## Non-critical bugs
