@@ -22,6 +22,9 @@ Traceback (most recent call last):
 TypeError: object of type 'NoneType' has no len()
 ```
 
+### getDocumentName() Python API cannot handle characters outside of current Windows codepage
+getDocumentName() returns character outside of current Windows codepage as "?". For example, Hangul character and emoji in file name are converted to "?" in Japanese environment (cp932).
+
 ### Description of setBookmark() Python API in the help document is incorrect
 The help document says that setBookmark() takes three parameters.  
 ```
