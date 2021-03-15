@@ -1,5 +1,5 @@
 The following is the list of bugs of McAfee FileInsight hex editor (version 3.5 Build 800) that I found in the past.
-I created this page because I was not able to find contact information to report the bugs. I hope the developers of FileInsight to find this page and fix them.
+I created this page because I was not able to find contact information to report the bugs. I hope the developers of FileInsight to see this page and fix them.
 
 ***
 ## Critical bugs
