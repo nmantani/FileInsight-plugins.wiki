@@ -13,7 +13,7 @@ Not displaying "}" is critial for solving CTF challenges because "}" is frequent
 If you click FileInsight main window during a window of showSimpleDialog() is shown, the window of showSimpleDialog() will go behind the main window and no further operation will be possible because the main window is freezed. So I had to create a replacement of showSimpleDialog() with Tkinter for my plugins.
 
 ## Non-critical bugs
-### getSelection() Python API always fails with specific region
+### getSelection() Python API always fails with a specific region
 getSelection() always fails with the following error message when I selected a region from offset 0x40 to 0x7f. And this error happens to any file with the same selection.
 ```
 Error: getSelectionPy_Impl.
