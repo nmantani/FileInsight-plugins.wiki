@@ -14,7 +14,7 @@ If you click FileInsight main window during a window of showSimpleDialog() is sh
 
 ## Non-critical bugs
 ### getSelection() Python API always fails for specific region
-getSelection() always fails with the following error message when I selected a region from offset 0x40 to 0x7f and this error happens for any file with the same selection.
+getSelection() always fails with the following error message when I selected a region from offset 0x40 to 0x7f. And this error happens to any file with the same selection.
 ```
 Error: getSelectionPy_Impl.
 Traceback (most recent call last):
