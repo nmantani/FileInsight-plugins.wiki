@@ -7,7 +7,7 @@ I created this page because I was not able to find contact information to report
 getDocument() should return all content of a file, but it returns truncated data. So I have to use getByteAt() to recover missing data for my plugins and it is time consuming to call getByteAt() many times for large files. getSelection() does not have this problem.
 
 ### "}" (0x7d) and "~" (0x7e) are not displayed in hex view
-In text view, they are displayed correctly.
+Not displaying "}" is critial for solving CTF challenges because "}" is frequently used at the end of flags. In text view, they are displayed correctly.
 
 ### Window of showSimpleDialog() Python API is not modal
 If you click FileInsight main window during a window of showSimpleDialog() is shown, the window of showSimpleDialog() will go behind the main window and no further operation will be possible because the main window is freezed. So I had to create a replacement of showSimpleDialog() with Tkinter for my plugins.
