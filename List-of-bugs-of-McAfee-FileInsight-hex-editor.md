@@ -4,7 +4,7 @@ I created this page because I was not able to find contact information to report
 ***
 ## Critical bugs
 ### getDocument() Python API returns truncated data
-getDocument() should return all content of a file, but it returns truncated data. So I have to use getByteAt() to recover missing data for my plugins and it is time consuming to call getByteAt() many times. getSelection() works correctly.
+getDocument() should return all content of a file, but it returns truncated data. So I have to use getByteAt() to recover missing data for my plugins and it is time consuming to call getByteAt() many times for large files. getSelection() does not have this problem.
 
 ### "}" (0x7d) and "~" (0x7e) are not displayed in hex view
 In text view, they are displayed correctly.
