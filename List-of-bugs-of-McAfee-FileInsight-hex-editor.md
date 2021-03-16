@@ -10,7 +10,7 @@ getDocument() should return all content of a file, but it returns truncated data
 In text view, they are displayed correctly.
 
 ### Window of showSimpleDialog() Python API is not modal
-If you click FileInsight main window during a window of showSimpleDialog() is shown, the window of showSimpleDialog() will go behind the main window and no further operation will be possible because the main window is freezed. So I created a replacement of showSimpleDialog() with Tkinter for my plugins.
+If you click FileInsight main window during a window of showSimpleDialog() is shown, the window of showSimpleDialog() will go behind the main window and no further operation will be possible because the main window is freezed. So I had to create a replacement of showSimpleDialog() with Tkinter for my plugins.
 
 ## Non-critical bugs
 ### getSelection() Python API always fails for specific region
