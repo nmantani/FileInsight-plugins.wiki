@@ -22,7 +22,7 @@ I used "Byte histgram" plugin to check byte frequency.
 
 ![6.png](images/use-case-2/6.png)
 
-"Guess multibyte XOR keys" plugin can be used to defeat rolling XOR, This plugin guesses XOR keys based on revealed XOR keys (XORed with 0x00 of original file).
+"Guess multibyte XOR keys" plugin can be used to defeat rolling XOR. This plugin guesses XOR keys based on revealed XOR keys (XORed with 0x00 of original file).
 
 ![7.png](images/use-case-2/7.png)
 
