@@ -8,7 +8,7 @@ While scrolling down, I found that suspicious binary data was embedded from offs
 
 ![2.png](images/use-case-2/2.png)
 
-There were sequence of bytes from 0x00 to 0xff at the end of the file. So I assumed that a malware executable file was embedded into the file and its content was XORed while incrementing XOR key (rolling XOR).
+There was sequence of bytes from 0x00 to 0xff at the end of the file. So I assumed that a malware executable file was embedded into the file and its content was XORed while incrementing XOR key (rolling XOR).
 
 ![3.png](images/use-case-2/3.png)
 
