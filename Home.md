@@ -1,5 +1,7 @@
 Welcome to the FileInsight-plugins wiki!
 
-[Use case 1 executable file embedded in Excel file](https://github.com/nmantani/FileInsight-plugins/wiki/Use-case-1-executable-file-embedded-in-Excel-file)
+* [Use case 1 executable file embedded in Excel file](https://github.com/nmantani/FileInsight-plugins/wiki/Use-case-1-executable-file-embedded-in-Excel-file)
 
-[List of bugs of McAfee FileInsight hex editor](https://github.com/nmantani/FileInsight-plugins/wiki/List-of-bugs-of-McAfee-FileInsight-hex-editor)
+* [Use case 2 executable file embedded in RTF file](https://github.com/nmantani/FileInsight-plugins/wiki/Use-case-2--executable-file-embedded-in-RTF-file)
+
+* [List of bugs of McAfee FileInsight hex editor](https://github.com/nmantani/FileInsight-plugins/wiki/List-of-bugs-of-McAfee-FileInsight-hex-editor)
