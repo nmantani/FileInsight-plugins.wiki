@@ -4,4 +4,6 @@ Welcome to the FileInsight-plugins wiki!
 
 * [Use case 2 executable file embedded in RTF file](https://github.com/nmantani/FileInsight-plugins/wiki/Use-case-2--executable-file-embedded-in-RTF-file)
 
+* [Use case 3 obfuscated PHP webshell](https://github.com/nmantani/FileInsight-plugins/wiki/Use-case-3--obfuscated-PHP-webshell)
+
 * [List of bugs of McAfee FileInsight hex editor](https://github.com/nmantani/FileInsight-plugins/wiki/List-of-bugs-of-McAfee-FileInsight-hex-editor)
