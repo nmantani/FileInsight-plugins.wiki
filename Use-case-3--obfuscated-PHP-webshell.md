@@ -20,7 +20,7 @@ The argument was decoded and bookmarked.
 
 ![5.png](images/use-case-3/5.png)
 
-I clicked the bookmark (0x36) in Bookmarks tab to select the decoded region.
+I clicked the bookmark (0x35) in Bookmarks tab to select the decoded region.
 
 ![6.png](images/use-case-3/6.png)
 
