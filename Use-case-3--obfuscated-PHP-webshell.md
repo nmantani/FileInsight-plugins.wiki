@@ -1,4 +1,4 @@
-In this use case, I analyzed an obfuscated PHP websell file. Though this file can be deobfuscated by replacing "eval" with "print" and executing it with PHP CLI, I deobfuscated it manually with FileInsight-plugin. 😁
+In this use case, I analyzed an obfuscated PHP webshell file. Though this file can be deobfuscated by replacing "eval" with "print" and executing it with PHP CLI, I deobfuscated it manually with FileInsight-plugin. 😁
 
 First I opened the file with FileInsight.
 
