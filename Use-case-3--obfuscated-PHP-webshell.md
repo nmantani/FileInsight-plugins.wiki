@@ -4,7 +4,7 @@ First I opened the file with FileInsight.
 
 ![1.png](images/use-case-3/1.png)
 
-The PHP code decodes itself with str_rot13(), strrev() and base64_decode(), then executes with eval(). I hit Ctrl-H key to switch from text view to hex view (hitting Ctrl-T can switch to text view).
+The PHP code decodes itself with str_rot13(), strrev(), base64_decode() and gzinflate(), then executes with eval(). I hit Ctrl-H key to switch from text view to hex view (hitting Ctrl-T can switch to text view).
 
 ![2.png](images/use-case-3/2.png)
 
