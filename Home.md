@@ -6,4 +6,6 @@ Welcome to the FileInsight-plugins wiki!
 
 * [Use case 3: obfuscated PHP webshell](https://github.com/nmantani/FileInsight-plugins/wiki/Use-case-3--obfuscated-PHP-webshell)
 
+* [Use case 4: YARA rule testing](https://github.com/nmantani/FileInsight-plugins/wiki/Use-case-4--YARA-rule-testing)
+
 * [List of bugs of McAfee FileInsight hex editor](https://github.com/nmantani/FileInsight-plugins/wiki/List-of-bugs-of-McAfee-FileInsight-hex-editor)
