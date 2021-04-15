@@ -52,7 +52,7 @@ I used YARA scan plugin to scan the malware file with the YARA rule.
 
 ![8.png](images/use-case-4/8.png)
 
-Matched strings were shown in the Output tab and bookmarked. I jumped to the strings by clicking bookmarks.
+Matched strings were shown in the Output tab and bookmarked. All strings in the YARA rule were matched successfully.
 
 ![9.png](images/use-case-4/9.png)
 
