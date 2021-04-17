@@ -50,6 +50,8 @@ I used YARA scan plugin to scan the malware file with the YARA rule.
 
 ![7.png](images/use-case-4/7.png)
 
+File to be scanned and YARA rule file can be selected from currently opened files.
+
 ![8.png](images/use-case-4/8.png)
 
 Matched strings were shown in the Output tab and bookmarked. All strings in the YARA rule were matched successfully.
