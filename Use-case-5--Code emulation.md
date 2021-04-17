@@ -144,7 +144,6 @@ The second sample file is a Linux executable file that I created for this use ca
 int main(int argc, char *argv[])
 {
     char *msg;
-    int msg_len;
 
     msg = malloc(64);
     msg[0] = 'T';
