@@ -66,3 +66,10 @@ I used "Hash values" plugin to calculate hash values of the DLL file.
 
 I saved the DLL file and I was able to proceed further analysis. You can defeat rolling XOR with FileInsight-plugins! 😁
 
+### Hash values of the RTF file:
+```
+MD5: 61be158fb2e20fbf5437e0deec6307aa
+SHA1: bbb857110cc9dcf374be331bf4c2ff921e0c2469
+SHA256: 7eb1defca13801b8afb0674305f4292aa9f2f80f295f8c7ff135d887ad477b64
+ssdeep: 12288:+B5J48HGSbr00IENexEZzpJ9qTOuM5MNDoYnE:9kGr0IExzpJ9qO15MGYnE
+```

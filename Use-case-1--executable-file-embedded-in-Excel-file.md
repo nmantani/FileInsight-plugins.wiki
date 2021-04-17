@@ -86,5 +86,10 @@ I selected IDA free to open the file for further analysis.
 
 FileInsight-plugin can be used to decode and extract embedded malware executable file like this. 😉
 
-
-
+### Hash values of the Excel file:
+```
+MD5: 6bb32ce95fbfaadad19212080ed0268b
+SHA1: 9bb5442c6778d4ab5716e118bcca558ee46d0ac4
+SHA256: ceb0af188c5c1f1fc60c8446ea3cb5fa6d3d6c6b1f173e1161434afc7e3474a3
+ssdeep: 6144:dbL6vr7ZtpxBbi636Ls0b64/gbhwD/nv/LMezJUJwf:dbL6zdPxBb56LPzoa7nHLMezJUJG
+```

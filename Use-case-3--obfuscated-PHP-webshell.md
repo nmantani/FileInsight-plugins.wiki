@@ -74,3 +74,10 @@ I hit Ctrl-T key to switch to text view. Finally the code of the webshell was de
 
 FileInsight-plugins has plugins that support many encodings, compression algorithms and crypto algorithms. They are helpful for deobfuscation! 😉
 
+### Hash values of the PHP webshell file:
+```
+MD5: 5ec224ab2f44f05dde2141f8f5ef6cae
+SHA1: 63b4f466fec4bf8fe45d4a509b7e694635a6af5b
+SHA256: a9008eeb58dce33b6a0871ba69762954b20cfe1bb67bdc4400523a44abf5110d
+ssdeep: 1536:sXWY+aBnDQNoPH+DbPs58ZXoc6q2jzQsXtKu6Yp5Cg5IR:qwOPsPs58CcD263uCg5IR
+```

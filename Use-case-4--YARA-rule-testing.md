@@ -60,3 +60,12 @@ Matched strings were shown in the Output tab and bookmarked. All strings in the 
 
 FileInsight-plugins can be used for extracting unique text strings and testing newly created YARA rule! 😊
 
+### Hash values of the executable file of Zebrocy malware:
+```
+MD5: 1bcf064650aef06d83484d991bdf6750
+SHA1: fa67e97c52788de5dea0959d455362aa4843eff0
+SHA256: 19be1aedc36a6f7d1fcbd9c689757d3d09b7dad7136b4f419a45e6187f54f772
+ssdeep: 24576:P7AKkolpDEI+UTUqCg5D5WmQW9Ulg/bdG:PblVfP9+gzA
+imphash: e007bab47e80f9d3e219cf9754001187
+impfuzzy: 192:HN+xT1rp3s6LcPOQJbuuaxSUvK9tso1XEJe71:UB1t3oPOQ5aq9xb
+```
