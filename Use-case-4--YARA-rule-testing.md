@@ -1,22 +1,22 @@
-In this use case, I created a YARA rule from an executable file of Zebrocy malware that is used by APT28 (also known as Fancy Bear).
+In this use case, a YARA rule is created from an executable file of Zebrocy malware that is used by APT28 (also known as Fancy Bear).
 
-First I open the file with FileInsight.
+Open the malware executable file with FileInsight.
 
 ![1.png](images/use-case-4/1.png)
 
-I used Strings plugin to extract unique text strings from the file.
+Use Strings plugin to extract unique text strings from the file.
 
 ![2.png](images/use-case-4/2.png)
 
-I clicked "OK" button with the following settings.
+Click "OK" button with the following settings.
 
 ![3.png](images/use-case-4/3.png)
 
-Text strings were extracted and some hex strings were automatically decoded by enabling "Decode hex / BASE64 encoded text strings" in the plugin setting dialog.
+Text strings are extracted and some hex strings are automatically decoded by enabling "Decode hex / BASE64 encoded text strings" in the plugin setting dialog.
 
 ![4.png](images/use-case-4/4.png)
 
-I created the following YARA rule file (newrule.yar) based on the hex strings.
+The following YARA rule file (newrule.yar) is created based on the hex strings.
 
 ```
 rule apt28_zebrocy {
@@ -40,13 +40,13 @@ rule apt28_zebrocy {
 }
 ```
 
-I opened the YARA rule file with FileInsight and clicked "New Vertical Tab Group" to show it and the malware file side by side.
+Open the YARA rule file with FileInsight and click "New Vertical Tab Group" to show it and the malware file side by side.
 
 ![5.png](images/use-case-4/5.png)
 
 ![6.png](images/use-case-4/6.png)
 
-I used YARA scan plugin to scan the malware file with the YARA rule.
+Use YARA scan plugin to scan the malware file with the YARA rule.
 
 ![7.png](images/use-case-4/7.png)
 
@@ -54,13 +54,13 @@ File to be scanned and YARA rule file can be selected from currently opened file
 
 ![8.png](images/use-case-4/8.png)
 
-Matched strings were shown in the Output tab and bookmarked. All strings in the YARA rule were matched successfully.
+Matched strings are shown in the Output tab and bookmarked. All strings in the YARA rule are matched successfully.
 
 ![9.png](images/use-case-4/9.png)
 
 FileInsight-plugins can be used for extracting unique text strings and testing newly created YARA rule! 😊
 
-### Hash values of the executable file of Zebrocy malware:
+### Hash values of the Zebrocy malware executable file:
 ```
 MD5: 1bcf064650aef06d83484d991bdf6750
 SHA1: fa67e97c52788de5dea0959d455362aa4843eff0
